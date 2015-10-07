@@ -14,3 +14,7 @@ Vista Login
 Vista Admin Homepage
 
 ![](https://cloud.githubusercontent.com/assets/14946198/10352846/3b58f342-6d28-11e5-9f53-d3bd82167b51.png)
+
+Vista Administracion Admin
+
+![](https://cloud.githubusercontent.com/assets/14946198/10352909/a0614582-6d28-11e5-8edd-3c6ade7533fb.png)
