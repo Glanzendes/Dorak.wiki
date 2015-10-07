@@ -8,4 +8,4 @@ Pagina Principal
 
 Vista Login
 
-https://cloud.githubusercontent.com/assets/14946198/10352783/ddc0dac4-6d27-11e5-9e6a-5938ed62835f.png
+![](https://cloud.githubusercontent.com/assets/14946198/10352783/ddc0dac4-6d27-11e5-9e6a-5938ed62835f.png)
