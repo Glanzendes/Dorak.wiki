@@ -20,3 +20,5 @@ Vista Administracion Admin
 ![](https://cloud.githubusercontent.com/assets/14946198/10352909/a0614582-6d28-11e5-8edd-3c6ade7533fb.png)
 
 ![](https://cloud.githubusercontent.com/assets/14946198/10352935/ec30c5be-6d28-11e5-8df5-123314373c1e.png)
+
+![](https://cloud.githubusercontent.com/assets/14946198/10352935/ec30c5be-6d28-11e5-8df5-123314373c1e.png)
