@@ -7,3 +7,4 @@ Durante el uso de la aplicación se tiene usuarios de diversos niveles dependien
 2.Supervisor Empresa
 ![Caso de Uso Empresa](https://cloud.githubusercontent.com/assets/14946198/10352262/74a18334-6d24-11e5-8db2-1af655cd3da0.png)
 3.Administrativo Ministerio  
+![](https://cloud.githubusercontent.com/assets/14946198/10352264/79a3fca4-6d24-11e5-9a8d-659281957d19.png)
