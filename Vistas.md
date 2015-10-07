@@ -22,3 +22,7 @@ Vista Administracion Admin
 ![](https://cloud.githubusercontent.com/assets/14946198/10352935/ec30c5be-6d28-11e5-8df5-123314373c1e.png)
 
 ![](https://cloud.githubusercontent.com/assets/14946198/10352982/55ef1ef6-6d29-11e5-8565-fb33c67c593e.png)
+
+Vista Supervisor Empresa
+
+![](https://cloud.githubusercontent.com/assets/14946198/10353014/9549cb64-6d29-11e5-9781-c933b93d9046.png)
